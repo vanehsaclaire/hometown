@@ -1,0 +1,88 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+body {
+    margin: 0;
+    text-align: center;
+    font-family: Rubik, sans-serif;
+}
+
+img {
+    width: 200px;
+    height: 200px;
+}
+
+#hero {
+    background-image: url("images/albay1.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 200px 65px 200px 65px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    background-color: #81c3d7;
+    padding: 5px 10px;
+    font-size: 45px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    background-color: #16425b;
+    color: white;
+    font-size: 25px;
+    padding: 5px 10px;
+    font-weight: lighter;
+    border-radius: 5px;
+    margin-top: 0;
+}
+
+#activities {
+    display: flex;
+    justify-content: center;
+    padding: 0 65px;
+}
+
+#top-activity {
+    padding: 50px 0;
+}
+
+.activity {
+    padding: 10px;
+}
+
+.activity img {
+    border-radius: 50%;
+}
+
+#guide {
+    display: flex;
+    width: 600px;
+    margin: 0 auto;
+    background-color: #16425b;
+    padding: 20px;
+    border-radius: 10px;
+    border-bottom: 5px solid #81c3d7;
+    margin-bottom: 100px;
+    align-items: center;
+    color: white;
+    font-weight: lighter;
+}
+
+#tour-guide {
+    border-radius: 50%;
+}
+
+#guide-text {
+    padding-left: 20px;
+}
